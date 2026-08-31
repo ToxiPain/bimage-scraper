@@ -1,0 +1,11 @@
+node_modules/
+downloads/
+*.log
+.env
+.git/
+.github/
+.gitignore
+.npmignore
+README.md
+examples/
+tests/

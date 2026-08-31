@@ -1,0 +1,21 @@
+{
+  "name": "bimage-scraper",
+  "version": "1.0.0",
+  "description": "Simple Bing Images scraper and downloader for Node.js",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "author": "ToxiPain",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
