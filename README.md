@@ -27,7 +27,7 @@ console.log(results);
 Lista de opciones de la función:
 
 - `query` (`string`, obligatorio): Texto a buscar.
-- `limit` (`number`, opcional, por defecto `10`): Cantidad máxima de imágenes a devolver (entero mayor o igual a `1`).
+- `limit` (`number`, opcional, por defecto `10`): Cantidad máxima de imágenes a devolver.
 - `download` (`boolean`, opcional, por defecto `false`): Si es `true`, descarga las imágenes al disco.
 - `output` (`string`, opcional, por defecto `"./downloads"`): Carpeta destino donde se guardan las descargas.
 
